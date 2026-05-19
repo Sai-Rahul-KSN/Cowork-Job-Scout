@@ -1,0 +1,17 @@
+# Personal data — never commit
+profile.md
+daily/
+*.csv
+
+# macOS noise
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Editor / IDE noise
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
